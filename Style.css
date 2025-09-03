@@ -1,10 +1,10 @@
 /* Creación de variables a  utilizar */
 :root {
-    --primary-color: #1d573e;
-    --secondary-color: #374432;
-    --text-color: #333333;;
-    --background-color: #f4f4f4;
-    --light-gray: #ecf0f1;
+    --primary-color: #31081F;
+    --secondary-color: #8F6593;
+    --text-color: #E3E4DB;
+    --background-color: #71816D;
+    --light-gray: #3B252C;
 }
 
 
@@ -13,14 +13,14 @@ body {
     line-height: 1.6;
     margin: 0;
     padding: 0;
-    background-color: var(--background-color);
-    color: var(--text-color);
+    background-color: #71816D;
+    color: #E3E4DB;
     scroll-behavior: smooth;
 }
 /*Sección para cambiar color de la barra de sección*/
 .header {
-    background: var(--secondary-color);
-    color: rgb(148, 109, 109);
+    background: #8F6593;
+    color: #3B252C;
     padding: 1rem 0;
     position: fixed;
     width: 100%;
@@ -50,8 +50,8 @@ body {
     list-style: none;
     cursor: pointer;
     padding: 0.5rem 1rem;
-    background-color: var(--primary-color);
-    color: white;
+    background-color: #31081F;
+    color: #3B252C;
     border-radius: 5px;
 }
 
@@ -63,7 +63,7 @@ body {
     display: flex;
     position: absolute;
     right: 0;
-    background-color: var(--secondary-color);
+    background-color: #8F6593;
     padding: 1rem;
     border-radius: 5px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
@@ -71,25 +71,25 @@ body {
 }
 
 .accordion-nav .nav-link {
-    color: white; /* Cambiar color de los enlaces dentro del acordeón */
+    color: #3B252C; /* Cambiar color de los enlaces dentro del acordeón */
     padding: 0.5rem 0;
     display: block;
 }
 
 .accordion-nav .nav-link:hover {
-    color: var(--light-gray);
+    color: #3B252C;
 }
 
 /*Sección para cambiar color de las palabras en la barra de sección*/
 .nav-link {
-    color: rgb(93, 94, 32);
+    color: #3B252C;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
 .nav-link:hover {
-    color: var(--primary-color);
+    color: #31081F;
 }
 
 /* Estilos de secciones */
@@ -101,13 +101,13 @@ body {
 /*Color y tamaño del area para la foto de perfil y resumen*/
 .profile-section {
     padding-top: 100px; /* Espacio para el header fijo */
-    background-color: rgb(243, 243, 243);
+    background-color: #71816D;
 }
 
 /*Tamaño del titulo para estudios y experiencia*/
 .section-title {
     font-size: 2rem;
-    color: var(--secondary-color);
+    color: #8F6593;
     margin-bottom: 2rem;
     position: relative;
     display: inline-block;
@@ -118,7 +118,7 @@ body {
     display: block;
     width: 50%;
     height: 4px;
-    background: var(--primary-color);
+    background: #31081F;
     margin: 10px auto 0;
 }
 
@@ -128,7 +128,7 @@ body {
     height: 250px;
     border-radius: 90%;
     object-fit: cover;
-    border: 5px solid var(--primary-color);
+    border: 5px solid #8F6593;
     margin-bottom: 1rem;
 }
 
@@ -136,7 +136,7 @@ body {
 .profile-name {
     font-size: 2.5rem;
     margin: 0.5rem 0;
-    color: var(--secondary-color);
+    color: #8F6593;
 }
 
 .profile-summary {
@@ -152,8 +152,8 @@ body {
 /*Sección para cambiar colores de fondo, tamaño de letra y alineación del texto o contenedores
 del area de Estudios realizados y experiencia laboral*/
 .list li {
-    background-color: rgb(210, 238, 205);
-    border-left: 5px solid var(--primary-color);
+    background-color: #3B252C;
+    border-left: 5px solid #31081F;
     padding: 1rem;
     margin-bottom: 1rem;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -162,7 +162,7 @@ del area de Estudios realizados y experiencia laboral*/
 
 .list-inline li {
     display: inline-block;
-    background-color: var(--light-gray);
+    background-color: #3B252C;
     padding: 0.5rem 1rem;
     border-radius: 20px;
     margin: 0.5rem;
@@ -189,8 +189,8 @@ del area de Estudios realizados y experiencia laboral*/
 
 /*Sección para cambiar el color a la letra o fondo de cada link en el Linktree */
 .linktree-link {
-    background-color: rgb(220, 200, 150);
-    color: rgb(250, 250, 250);
+    background-color: #3B252C;
+    color: #3B252C;
     text-decoration: none;
     padding: 1rem 2rem;
     width: 250px;
@@ -200,7 +200,7 @@ del area de Estudios realizados y experiencia laboral*/
 
 /*Efecto de otro color al pasar el mouse por el botón*/
 .linktree-link:hover {
-    background-color: #2980b9;
+    background-color: #71816D;
 }
 
 /* Contact Form */
@@ -223,8 +223,8 @@ del area de Estudios realizados y experiencia laboral*/
 
 /*Sección para cambiar el color del botón de enviar mensaje y el color de la letra */
 .submit-button {
-    background-color: var(--primary-color);
-    color: white;
+    background-color: #31081F;
+    color: #3B252C;
     border: none;
     padding: 1rem;
     border-radius: 5px;
@@ -235,15 +235,15 @@ del area de Estudios realizados y experiencia laboral*/
 
 /*Para cambiar el efecto de color al pasar el mouse por el boton de "Enviar Mensaje"*/
 .submit-button:hover {
-    background-color: #576066;
+    background-color: #71816D;
 }
 
 /* Footer */
 .footer {
     text-align: center;
     padding: 1rem;
-    background-color: var(--secondary-color);
-    color: white;
+    background-color: #8F6593;
+    color: #3B252C;
 }
 
 /* Media Queries para responsividad  ¡¡¡No tocar, nos da diseño responsive!!! */
@@ -276,4 +276,5 @@ del area de Estudios realizados y experiencia laboral*/
     .list li {
         text-align: center;
     }
+
 }
